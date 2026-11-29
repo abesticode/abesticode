@@ -73,9 +73,9 @@
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64k+ | 2 | 2026-11-17 |
 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38k+ | 1 | 2025-09-12 |
 | [langgenius/dify-official-plugins](https://github.com/langgenius/dify-official-plugins) | 644+ | 6 | 2026-08-23 |
-| [langgenius/dify-plugins](https://github.com/langgenius/dify-plugins) | 565+ | 4 | 2026-08-04 |
+| [langgenius/dify-plugins](https://github.com/langgenius/dify-plugins) | 566+ | 4 | 2026-08-04 |
 
-*🔄 Last updated: 2026-11-28 07:10 UTC*
+*🔄 Last updated: 2026-11-29 06:43 UTC*
 
 </div>
 
