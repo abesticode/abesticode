@@ -75,7 +75,7 @@
 | [langgenius/dify-official-plugins](https://github.com/langgenius/dify-official-plugins) | 643+ | 6 | 2026-08-23 |
 | [langgenius/dify-plugins](https://github.com/langgenius/dify-plugins) | 567+ | 4 | 2026-08-04 |
 
-*🔄 Last updated: 2026-12-02 20:59 UTC*
+*🔄 Last updated: 2026-12-04 00:38 UTC*
 
 </div>
 
