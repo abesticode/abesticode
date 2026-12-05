@@ -70,12 +70,12 @@
 |:---|:---:|:---:|:---:|
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213k+ | 1 | 2025-10-23 |
 | [langgenius/dify](https://github.com/langgenius/dify) | 162k+ | 3 | 2025-12-14 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64k+ | 2 | 2026-11-17 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65k+ | 2 | 2026-11-17 |
 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38k+ | 1 | 2025-09-12 |
 | [langgenius/dify-official-plugins](https://github.com/langgenius/dify-official-plugins) | 643+ | 6 | 2026-08-23 |
-| [langgenius/dify-plugins](https://github.com/langgenius/dify-plugins) | 567+ | 4 | 2026-08-04 |
+| [langgenius/dify-plugins](https://github.com/langgenius/dify-plugins) | 566+ | 4 | 2026-08-04 |
 
-*🔄 Last updated: 2026-12-04 00:38 UTC*
+*🔄 Last updated: 2026-12-05 06:59 UTC*
 
 </div>
 
